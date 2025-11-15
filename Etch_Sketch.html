@@ -11,15 +11,18 @@
 <body>
     <h1 id="title"> Etch-a-Sketch</h1>
     <div class="grid">
+        <form class="color">
+            Please enter color:<input type="text" id="color">
+        </form>
         <label class="text_a">Number of grids </label>
-        <input type="range" id="gridSize" min="2" max="64" step="1">
+        <input type="range" id="gridSize" min="2" max="100" step="1">
         <p id="text_b">Number of grids： <output id="value"></output></p>
         <button id="clean">clean</button>
     </div>
 
 
     <div class="container">
-      
+
     </div>
     <script src="Etch_Sketch.js"></script>
 </body>
